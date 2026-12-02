@@ -2,28 +2,28 @@
 class Proofmarks < Formula
   desc "Marks what reads like AI slop on your page and says why"
   homepage "https://github.com/tortastudios/proofmarks"
-  version "0.1.4"
+  version "0.1.5"
   license "FSL-1.1-MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/tortastudios/proofmarks/releases/download/v0.1.4/proofmarks-0.1.4-darwin-arm64.tar.gz"
-      sha256 "e30af8ccffc8597ad3fd004e3261d590b01fb196a9c85c81316e8d8794e88211"
+      url "https://github.com/tortastudios/proofmarks/releases/download/v0.1.5/proofmarks-0.1.5-darwin-arm64.tar.gz"
+      sha256 "f646c99d124b81cd0e54c2a44e895376039774b80b099f7707eef2833799cf67"
     end
     on_intel do
-      url "https://github.com/tortastudios/proofmarks/releases/download/v0.1.4/proofmarks-0.1.4-darwin-x64.tar.gz"
-      sha256 "dd1759d2c506b6e1d90cc9b3599f65d2c4edac373280d45b0ca39ed0ed55f9b2"
+      url "https://github.com/tortastudios/proofmarks/releases/download/v0.1.5/proofmarks-0.1.5-darwin-x64.tar.gz"
+      sha256 "714b1cc43ee3fab8b674fa8a16ed9e1b97835d518388c575f49ec222aa29cb74"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/tortastudios/proofmarks/releases/download/v0.1.4/proofmarks-0.1.4-linux-arm64.tar.gz"
-      sha256 "338255b6ff1a226eb810e0e632c7b367baa9ea1c49d1269ac10c2ec06995f71d"
+      url "https://github.com/tortastudios/proofmarks/releases/download/v0.1.5/proofmarks-0.1.5-linux-arm64.tar.gz"
+      sha256 "7e97a79eea61458806777a4356f14e470fd900ca1787da68d8645ed169c2e14d"
     end
     on_intel do
-      url "https://github.com/tortastudios/proofmarks/releases/download/v0.1.4/proofmarks-0.1.4-linux-x64.tar.gz"
-      sha256 "4b7acf8cca656edd0ac4a58dd3cf51d3729d34e5493711a276791c409f6d6e93"
+      url "https://github.com/tortastudios/proofmarks/releases/download/v0.1.5/proofmarks-0.1.5-linux-x64.tar.gz"
+      sha256 "06a35e6c4257e6b792981eac0bb0b87875d90bb2f43701be019dc0a102d59c14"
     end
   end
 
